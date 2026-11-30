@@ -1,11 +1,11 @@
 {
-	"updated": "2026-10-28",
+	"updated": "2026-11-26",
 	"sections": [
 		{
 			"title": "Summary",
 			"entries": [
 				{
-					"title": "Full-stack developer (React, TypeScript, Python, React Native) currently building an AI-based photo delivery platform at Snapshareai. Independently designed, shipped and operated PlayON, a World Cup prediction platform that ran in production for a full tournament with 271 active users and 94k page views (React 19 + Supabase). Other recent work spans a prediction-market arbitrage terminal and a high-frequency decision engine over live exchange orderbooks (Python, WebSockets, FastAPI).",
+					"title": "Full-stack developer (React, TypeScript, Python, React Native) currently building an AI-based photo delivery platform at Snapshareai. Independently designed, shipped and operated PlayON, a World Cup prediction platform that ran in production for a full tournament with 271 active users and 94k page views (React 19 + Supabase). Also built and runs TACA, a live Telegram cricket game with an adaptive solo bot (FastAPI), and Eden, its companion PWA and my first Svelte app.",
 					"date": "",
 					"lines": [],
 					"items": []
@@ -37,6 +37,11 @@
 						},
 						{
 							"text": "Built CRM modules (Clients and Jobs) for structured handling of event data, client management, and job lifecycle flows.",
+							"date": "",
+							"detail": ""
+						},
+						{
+							"text": "Work across the frontend and Python backends (FastAPI + PostgreSQL CRM backend), shipping API changes through dev, staging and production.",
 							"date": "",
 							"detail": ""
 						},
@@ -73,11 +78,11 @@
 					"title": "Programming Languages: TypeScript, JavaScript, Python, PHP, Dart, Solidity, Java, C, C++, HTML, CSS",
 					"date": "",
 					"lines": [
-						"Frontend: React (18/19), Next.js, Vite, Tailwind CSS, React Native (Expo), Flutter",
-						"Backend: FastAPI, Flask, REST APIs, WebSockets, Supabase (Postgres, RLS, Edge Functions), Firebase, Redis (caching), MySQL",
+						"Frontend: React (18/19), Svelte 5, Next.js, Vite, Tailwind CSS, Progressive Web Apps (PWA), React Native (Expo), Flutter",
+						"Backend: FastAPI, Flask, REST APIs, WebSockets, Supabase (Postgres, RLS, Edge Functions), PostgreSQL, SQLite, Firebase, Redis (caching), MySQL",
 						"Blockchain: Solidity, Hardhat, Ethers.js, Web3.js, BNB Chain (testnet), wallet integration",
-						"DevOps/Tools: Git, GitHub Actions, Docker, Vercel, Selenium, Android Studio",
-						"APIs: Binance WebSocket, Polymarket, Fliq, RailRadar, Google Maps, Overpass, Gemini, Football-Data",
+						"DevOps/Tools: Git, GitHub Actions, Docker, Vercel, Oracle Cloud (Linux VM, systemd), Selenium, Android Studio",
+						"APIs: Telegram Bot API, WhatsApp Cloud API, Binance WebSocket, Polymarket, Fliq, RailRadar, Google Maps, Overpass, Gemini, Football-Data",
 						"Languages : English, Malayalam, Tamil, Hindi"
 					],
 					"items": []
@@ -122,53 +127,34 @@
 					]
 				},
 				{
-					"title": "Hercules: Prediction-Market Arbitrage Dashboard",
-					"date": "Jan to Feb 2026",
+					"title": "TACA and Eden: Telegram Cricket Game and Companion Web App",
+					"date": "Feb 2026 to Present",
 					"lines": [
-						"GitHub: https://github.com/ad714/hercules"
+						"Live: https://t.me/ocl_umpire_bot, Eden: https://wacabot.duckdns.org/app, (private repo)"
 					],
 					"items": [
 						{
-							"text": "Built a real-time React 18 + TypeScript (Vite 7) terminal that monitors live Fliq prediction markets and cross-references 1,000+ Polymarket assets to surface cross-platform arbitrage opportunities.",
+							"text": "Built and run TACA, a Telegram bot that auto-umpires digit hand-cricket for Kerala cricket groups (solo vs the bot, 1v1, group, series). Simple on the surface; underneath, a full match state machine (toss, innings, overs, super overs) snapshotted to SQLite so a restart never loses a live game. 110 users in its first weeks, 53% next-day retention, about 8 games each.",
 							"date": "",
 							"detail": ""
 						},
 						{
-							"text": "Integrated Gemini 1.5 Flash to semantically verify market pairings, plus category grouping, noise filtering and a payoff simulator.",
+							"text": "Solo mode reads each player: it learns their digit habits from recent matches over a population prior refreshed from live play (Easy, Medium, Hard). On 37,823 labelled balls it predicts the next ball-by-ball digit 22.6% of the time for batters and 38.3% for bowlers, vs 16.7% blind.",
 							"date": "",
 							"detail": ""
 						},
 						{
-							"text": "Tech: React 18, TypeScript, Vite, REST APIs, Gemini API.",
-							"date": "",
-							"detail": ""
-						}
-					]
-				},
-				{
-					"title": "Fliq-Arb and fliqr: High-Frequency Arbitrage Engine",
-					"date": "Dec 2025 to Jan 2026",
-					"lines": [
-						"GitHub: https://github.com/ad714/Fliq-Arb"
-					],
-					"items": [
-						{
-							"text": "Engineered a Python decision engine linking live Binance BTC/USDT prices (WebSocket) to Fliq prediction-market orderbooks, with a FastAPI monitoring dashboard and full trade telemetry.",
+							"text": "Match-event telemetry (completed, invalid input, failed DMs), acquisition by source and a DAU/WAU dashboard. A nightly release job runs lint, 1,000+ tests and smoke checks, deploys after live matches end and rolls back on a failed health check.",
 							"date": "",
 							"detail": ""
 						},
 						{
-							"text": "Implemented VWAP-based entry pricing, a momentum-persistence guard against false breakouts, and competitor-bot detection via orderbook analysis.",
+							"text": "Eden: the companion progressive web app, my first Svelte project: bot-issued login codes, profiles, career stats, leaderboards, head-to-head and live scoreboards.",
 							"date": "",
 							"detail": ""
 						},
 						{
-							"text": "Built fliqr, a Dockerized GitHub Actions cron service that continuously ingests newly listed markets.",
-							"date": "",
-							"detail": ""
-						},
-						{
-							"text": "Tech: Python, FastAPI, WebSockets, Docker, GitHub Actions.",
+							"text": "Tech: Python, FastAPI, SQLite, Telegram and WhatsApp Cloud APIs, Svelte 5 PWA, Oracle Cloud.",
 							"date": "",
 							"detail": ""
 						}
@@ -187,38 +173,14 @@
 							"detail": ""
 						},
 						{
-							"text": "Shipped the analytics dashboard as a dependency-free single-file HTML app with phone-number masking in the public build.",
-							"date": "",
-							"detail": ""
-						},
-						{
-							"text": "Tech: Python (stdlib only), CSV data pipeline, single-file HTML/JS.",
+							"text": "Shipped the dashboard as a dependency-free single-file HTML app with phone-number masking; the dataset now seeds TACA's solo bot. Tech: Python (stdlib only), CSV, HTML/JS.",
 							"date": "",
 							"detail": ""
 						}
 					]
 				},
 				{
-					"title": "Railway Gate Tracker (V2)",
-					"date": "May 2025 to Aug 2026",
-					"lines": [
-						"GitHub: https://github.com/ad714/railway-gate-tracker"
-					],
-					"items": [
-						{
-							"text": "Rearchitected a safety app predicting railway level-crossing closures along a driver's route from live train positions, replacing the V1 Selenium scraper with the RailRadar REST API and implementing haversine route-to-gate matching and ETA-based gate-occupancy prediction.",
-							"date": "",
-							"detail": ""
-						},
-						{
-							"text": "Tech: React Native (Expo), TypeScript, Python, FastAPI, Google Maps API, Overpass API.",
-							"date": "",
-							"detail": ""
-						}
-					]
-				},
-				{
-					"title": "Earlier: Onchain SIP, a Next.js + Solidity investment DApp on BNB Chain testnet (Jul to Aug 2025); Travel Token, a Flutter + Firebase expense splitter (Nov 2024).",
+					"title": "Earlier: Hercules and Fliq-Arb (github.com/ad714), personal prediction-market arbitrage tools: a React + TypeScript terminal matching Fliq and Polymarket markets, and a Python engine on live Binance WebSocket prices (Dec 2025 to Feb 2026); Railway Gate Tracker V2, a React Native + FastAPI app predicting level-crossing closures from live train positions via the RailRadar API (May 2025 to Aug 2026); Onchain SIP, a Next.js + Solidity investment DApp on BNB Chain testnet (Jul to Aug 2025); Travel Token, a Flutter + Firebase expense splitter (Nov 2024).",
 					"date": "",
 					"lines": [],
 					"items": []

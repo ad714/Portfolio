@@ -36,6 +36,10 @@
 			<video class="media" src="{assets}/media/{project.video}" poster="{assets}/media/{project.poster}" muted loop playsinline controls preload="metadata" aria-label={project.videoLabel}></video>
 		{/if}
 
+		{#if project.image}
+			<img class="media wide" src="{assets}/media/{project.image}" alt={project.imageLabel} loading="lazy" />
+		{/if}
+
 		<article class="prose">
 			<project.component />
 		</article>
@@ -60,6 +64,7 @@
 	.links a { font-weight: 500; text-decoration: underline; text-underline-offset: 4px; }
 	.links a:hover { text-decoration-thickness: 2px; }
 	.media { width: 100%; max-width: 380px; margin-top: 40px; border-radius: 4px; background: #000; }
+	.media.wide { max-width: none; }
 	.prose { margin-top: 48px; }
 	.next { display: grid; gap: 4px; margin-top: 80px; padding: 22px 24px; transition: background-color 200ms var(--ease); }
 	.next:hover { background: var(--comp-hover); }
