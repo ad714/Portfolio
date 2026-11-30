@@ -8,6 +8,8 @@ proofLabel: players, 104 fixtures
 headline: 21,506 predictions, 94k page views.
 line: A FIFA World Cup 2026 prediction game I designed, shipped and operated alone for the whole tournament.
 stack: React 19, React Router 7, Vite, Supabase (Postgres, RLS, Deno Edge Functions), Vercel
+image: playon-umami.jpg
+imageLabel: Umami analytics for PlayON, 2026. 8.41k visitors, 13.2k visits, 94.4k views, 20% bounce rate, 4 minutes 45 seconds average visit.
 links:
   - label: Final standings
     href: https://play-on-xi.vercel.app
